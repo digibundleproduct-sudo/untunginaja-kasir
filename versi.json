@@ -1,6 +1,6 @@
 {
-  "versi": "1.0.11",
-  "kode": 12,
+  "versi": "1.0.12",
+  "kode": 13,
   "link": "https://github.com/digibundleproduct-sudo/untunginaja-kasir/releases/latest/download/untunginaja-kasir.apk",
-  "catatan": "Perbaikan: cetak struk ke printer Bluetooth di HP/tablet Android 12 ke atas. Update saja, jangan uninstall."
+  "catatan": "Baru: catatan di bawah struk bisa beberapa baris, mis. password WiFi (Lainnya > Data toko & struk). Update saja, jangan uninstall."
 }
